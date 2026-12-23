@@ -37,9 +37,13 @@ here unless explicitly noted.
 
 ## HoloCubic / AIO
 
-- Original HoloCubic project by 稚晖君 and the AIO community.
+- Original HoloCubic project by 稚晖君:
+  https://github.com/peng-zhihui/HoloCubic
+- The AIO variant is a community hardware/firmware revision; its hardware
+  page is on OSHWHub, not GitHub.
 - Use here: hardware/form-factor inspiration for a small transparent cube
   display.
+- License: see the upstream repository.
 - No HoloCubic firmware or hardware design files are included.
 
 ## Pixel fish sprites

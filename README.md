@@ -187,6 +187,13 @@ pocket-tank-pi/
     └── pocket-tank-web.service
 ```
 
+## 参考项目
+
+- [OpenGhost](https://github.com/xanderchinxyz/OpenGhost) — Pepper's Ghost 光学/显示参考（MIT）
+- [PocketReef](https://github.com/gmchenn-sys/pocket-reef) — 1.54" ST7789 鱼缸/接线参考（MIT）
+- [Pocket Tank](https://github.com/mediacutlet/pocket-tank) — 行为设计灵感（PolyForm Noncommercial；未复制代码/模型/UI）
+- [HoloCubic](https://github.com/peng-zhihui/HoloCubic) — 透明小电视/小立方体硬件形态参考（许可见原仓库）
+
 ## 许可与致谢
 
 本项目自己的代码按 MIT 许可发布，见 [LICENSE](LICENSE)。  
