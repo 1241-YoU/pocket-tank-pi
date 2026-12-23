@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Secrets and local environment
+.ssh/
+*.key
+*.pem
+.env
+secrets*
+
+# Logs / runtime
+*.log
+*.pid
+*.sock
+
+# Build / archives
+build/
+dist/
+*.zip
+*.bundle
+*.tar.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
